@@ -113,7 +113,7 @@ for (spi in sp){
 
 ### add rarely used views
 # lowser part of iSeries 
-stopifnot(packageVersion("seasonal") >= "1.10.0")
+stopifnot(packageVersion("seasonal") >= "1.11.0")
 SPECS <- seasonal:::get_specs()
 
 # views already there
