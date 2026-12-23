@@ -9,7 +9,7 @@ Description: A graphical user interface to the 'seasonal' package and
   'X-13ARIMA-SEATS', the U.S. Census Bureau's seasonal adjustment software.
 Depends:
   R (>= 3.0.0),
-  seasonal (>= 1.10.0)
+  seasonal (>= 1.11.0)
 Encoding: UTF-8
 Imports:
   shinydashboard (>= 0.5.3),
@@ -20,6 +20,8 @@ Imports:
   xtable,
   xts,
   zoo
+Suggests:
+  testthat
 License: GPL-3
 URL: http://www.seasonal.website
 BugReports: https://github.com/christophsax/seasonalview/issues

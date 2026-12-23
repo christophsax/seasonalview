@@ -60,13 +60,13 @@ html_tests <- function(x, digits = 4){
   
   if (!is.null(x$resid)){
     # Box Ljung Test
-    bltest <- Box.test(x$resid, lag = 24, type = "Ljung")
-    blstars <- symnum(bltest$p.value, 
+    bltest <- x$lbq
+    blstars <- symnum(bltest["p.value"], 
                       corr = FALSE, na = FALSE, legend = FALSE,
                       cutpoints = c(0, 0.001, 0.01, 0.05, 0.1, 1), 
                       symbols = c("***", "**", "*", ".", " "))
     z <- c(z, list(c("Box-Ljung (H0: no residual autocorrelation)", 
-        formatC(bltest$statistic, digits = digits), blstars)))
+        formatC(bltest["statistic"], digits = digits), blstars)))
     
     # Normality
     swtest <- shapiro.test(x$resid)
